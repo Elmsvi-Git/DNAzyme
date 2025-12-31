@@ -12,11 +12,11 @@ import numpy as np
 # Load model
 @st.cache_resource
 def load_model():
-    return joblib.load("D:/University/Students/Rahimpuor/classifier.pkl")
+    return joblib.load("classifier.pkl")
 
 model = load_model()
 
-st.title("🧠 RNA-cleaving 10–23 DNAzyme ")
+st.title(" RNA-cleaving 10–23 DNAzyme Predication")
 
 st.write("Enter 10–23 DNAzyme feature values to get a prediction")
 
